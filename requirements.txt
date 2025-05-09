@@ -1,0 +1,15 @@
+# Selenium e gerenciamento automático de drivers
+selenium>=4.10.0,<5.0.0          # Selenium WebDriver com Selenium Manager embutido :contentReference[oaicite:0]{index=0}  
+webdriver-manager>=3.8.6,<4.0.0  # Baixa e atualiza automaticamente ChromeDriver, GeckoDriver etc. :contentReference[oaicite:1]{index=1}
+
+# Frameworks de teste  
+pytest>=7.0.0,<8.0.0            # Executor de testes moderno e extensível :contentReference[oaicite:2]{index=2}  
+pytest-xdist>=3.0.0,<4.0.0      # Execução paralela de testes para reduzir tempo de CI :contentReference[oaicite:3]{index=3}  
+allure-pytest>=2.13.0,<3.0.0    # Geração de relatórios avançados com Allure :contentReference[oaicite:4]{index=4}  
+
+# Qualidade de código (opcional)  
+flake8>=6.0.0,<7.0.0            # Verificação de estilo e padrões de código :contentReference[oaicite:5]{index=5}  
+
+# Gerenciamento de configuração  
+python-dotenv>=1.0.0,<2.0.0     # Carrega variáveis de ambiente de arquivos .env :contentReference[oaicite:6]{index=6}  
+PyYAML>=6.0,<7.0                # Parsing de arquivos YAML de configuração :contentReference[oaicite:7]{index=7}  
