@@ -1,4 +1,3 @@
-<!-- Badges -->
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)
 [![Selenium Version](https://img.shields.io/badge/selenium-4.x-green)](https://www.selenium.dev/)
 [![Licença MIT](https://img.shields.io/badge/licença-MIT-yellow)](LICENSE)
@@ -10,14 +9,15 @@ Bot em Python que preenche automaticamente o **Automation Practice Form** ([demo
 ---
 
 ## 📚 Índice
-- [Estrutura do Projeto](#-estrutura-do-projeto)
-- [Começando](#-começando)
-- [Pré-requisitos](#pré-requisitos)
-- [Instalação](#instalação)
-- [Uso](#-uso)
-- [Funcionalidades](#-funcionalidades)
-- [Contribuindo](#-contribuindo)
-- [Licença](#-licença)
+
+* [Estrutura do Projeto](#-estrutura-do-projeto)
+* [Começando](#-começando)
+* [Pré-requisitos](#pré-requisitos)
+* [Instalação](#instalação)
+* [Uso](#-uso)
+* [Funcionalidades](#-funcionalidades)
+* [Contribuindo](#-contribuindo)
+* [Licença](#-licença)
 
 ---
 
@@ -32,21 +32,29 @@ projeto/
 │   └── foto.jpg          # Imagem para upload (JPG/PNG)
 ├── requirements.txt      # Dependências do projeto
 └── fill_form.py          # Script principal de automação
-🚀 Começando
-Pré-requisitos
-Python 3.8+
+```
 
-Git (opcional)
+---
 
-Instalação
+## 🚀 Começando
+
+### Pré-requisitos
+
+* Python 3.8+
+* Git (opcional)
+
+### Instalação
+
 Clone o repositório:
 
-bash
+```bash
 git clone https://github.com/SEU_USUARIO/projeto.git
 cd projeto
+```
+
 Crie e ative o ambiente virtual:
 
-bash
+```bash
 # Linux/macOS
 python3 -m venv venv
 source venv/bin/activate
@@ -54,75 +62,89 @@ source venv/bin/activate
 # Windows
 python -m venv venv
 venv\Scripts\activate
+```
+
 Instale as dependências:
 
-bash
+```bash
 pip install --upgrade pip
 pip install -r requirements.txt
-⚙️ Uso
-Prepare os dados:
+```
 
-Coloque seu arquivo CSV em data/data.csv
+---
 
-Insira a imagem em imagens/foto.jpg
+## ⚙️ Uso
 
-Execute o script:
+### Prepare os dados:
 
-bash
+* Coloque seu arquivo CSV em `data/data.csv`
+* Insira a imagem em `imagens/foto.jpg`
+
+### Execute o script:
+
+```bash
 python fill_form.py
-Acompanhe a execução:
+```
 
-O navegador será aberto automaticamente
+### Acompanhe a execução:
 
-Cada registro do CSV será processado sequencialmente
+* O navegador será aberto automaticamente
+* Cada registro do CSV será processado sequencialmente
+* O formulário será submetido após cada preenchimento
 
-O formulário será submetido após cada preenchimento
+---
 
-✨ Funcionalidades
-✅ Preenchimento completo de campos:
+## ✨ Funcionalidades
 
-Nome, e-mail, telefone
+### ✅ Preenchimento completo de campos:
 
-Gênero, data de nascimento
+* Nome, e-mail, telefone
+* Gênero, data de nascimento
+* Endereço, hobbies, matérias
 
-Endereço, hobbies, matérias
+### 🖼 Upload automático de imagem:
 
-🖼 Upload automático de imagem:
+* Suporte para JPG e PNG
+* Caminho configurável
 
-Suporte para JPG e PNG
+### 🎯 Interação com elementos complexos:
 
-Caminho configurável
+* Dropdowns dinâmicos (Subjects)
+* Seleção de estado e cidade
+* Date Picker personalizado
 
-🎯 Interação com elementos complexos:
+### ⚡ Configuração simplificada:
 
-Dropdowns dinâmicos (Subjects)
+* Gerenciamento automático de drivers (Selenium 4)
+* Timeouts configuráveis
 
-Seleção de estado e cidade
+---
 
-Date Picker personalizado
+## 🤝 Contribuindo
 
-⚡ Configuração simplificada:
+1. Faça um fork do projeto
+2. Crie sua branch:
 
-Gerenciamento automático de drivers (Selenium 4)
-
-Timeouts configuráveis
-
-🤝 Contribuindo
-Faça um fork do projeto
-
-Crie sua branch:
-
-bash
+```bash
 git checkout -b feat/nova-feature
-Commit suas mudanças:
+```
 
-bash
+3. Commit suas mudanças:
+
+```bash
 git commit -m "feat: Minha nova feature"
-Push para a branch:
+```
 
-bash
+4. Push para a branch:
+
+```bash
 git push origin feat/nova-feature
-Abra um Pull Request
+```
 
-📝 Licença
-Este projeto está licenciado sob a MIT License - veja o arquivo LICENSE para detalhes.
+5. Abra um Pull Request
+
+---
+
+## 📝 Licença
+
+Este projeto está licenciado sob a MIT License - veja o arquivo [LICENSE](LICENSE) para detalhes.
