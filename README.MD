@@ -25,7 +25,7 @@ Bot em Python que preenche automaticamente o **Automation Practice Form** ([demo
 
 ```text
 projeto/
-├── venv/                 # Ambiente virtual Python
+├── venv/                 # Ambiente virtual Python (criado localmente, não versionado)
 ├── data/
 │   └── data.csv          # Dataset gerado pelo Mockaroo
 ├── imagens/
